@@ -508,14 +508,14 @@
             "workflow_outputs": []
         },
         "18": {
-            "annotation": "true = screen each assembly for contamination with NCBI FCS-GX and add the number of actions in the report to the EAR; false = skip",
+            "annotation": "CAUTION: usually takes a long time to start running.\ntrue = screen each assembly for contamination with NCBI FCS-GX and add the number of actions in the report to the EAR; false = skip",
             "content_id": null,
             "errors": null,
             "id": 18,
             "input_connections": {},
             "inputs": [
                 {
-                    "description": "true = screen each assembly for contamination with NCBI FCS-GX and add the number of actions in the report to the EAR; false = skip",
+                    "description": "CAUTION: usually takes a long time to start running.\ntrue = screen each assembly for contamination with NCBI FCS-GX and add the number of actions in the report to the EAR; false = skip",
                     "name": "Run FCS-GX contamination screen?"
                 }
             ],
@@ -1947,10 +1947,18 @@
                 }
             ],
             "position": {
-                "left": 1246.8491912009085,
-                "top": 232.00535270268242
+                "left": 1246.59375,
+                "top": 232
             },
-            "post_job_actions": {},
+            "post_job_actions": {
+                "TagDatasetActionaction_report": {
+                    "action_arguments": {
+                        "tags": "fcs_action_report"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "action_report"
+                }
+            },
             "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ncbi_fcs_gx/ncbi_fcs_gx/0.5.5+galaxy2",
             "tool_shed_repository": {
                 "changeset_revision": "5fe428757fab",
@@ -2125,7 +2133,15 @@
                 "left": 1467.2152655404918,
                 "top": 849.6293230666345
             },
-            "post_job_actions": {},
+            "post_job_actions": {
+                "TagDatasetActionaction_report": {
+                    "action_arguments": {
+                        "tags": "fcs_action_report"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "action_report"
+                }
+            },
             "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ncbi_fcs_gx/ncbi_fcs_gx/0.5.5+galaxy2",
             "tool_shed_repository": {
                 "changeset_revision": "5fe428757fab",
@@ -3457,8 +3473,8 @@
                 }
             ],
             "position": {
-                "left": 1196.7832503589686,
-                "top": 3425.2841254796003
+                "left": 1197.015625,
+                "top": 3425.0390625
             },
             "post_job_actions": {
                 "HideDatasetActionread_db": {
@@ -3531,7 +3547,36 @@
                 "left": 2216.2634571547032,
                 "top": 2147.2225882051894
             },
-            "post_job_actions": {},
+            "post_job_actions": {
+                "TagDatasetActionhist_files": {
+                    "action_arguments": {
+                        "tags": "merqury_histogram"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "hist_files"
+                },
+                "TagDatasetActionpng_files": {
+                    "action_arguments": {
+                        "tags": "merqury_png"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "png_files"
+                },
+                "TagDatasetActionqv_files": {
+                    "action_arguments": {
+                        "tags": "merqury_qv"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "qv_files"
+                },
+                "TagDatasetActionstats_files": {
+                    "action_arguments": {
+                        "tags": "merqury_completeness"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "stats_files"
+                }
+            },
             "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/merqury/merqury/1.3+galaxy4",
             "tool_shed_repository": {
                 "changeset_revision": "eb7b00ec347d",
@@ -3573,8 +3618,8 @@
                 }
             ],
             "position": {
-                "left": 1604.314079337663,
-                "top": 2996.7762247252576
+                "left": 1627.1484375,
+                "top": 2819.0234375
             },
             "post_job_actions": {
                 "HideDatasetActionread_db_hist": {
@@ -3994,7 +4039,15 @@
                 "left": 3003.4443075885965,
                 "top": 216.37048115392713
             },
-            "post_job_actions": {},
+            "post_job_actions": {
+                "TagDatasetActionEAR_pdf": {
+                    "action_arguments": {
+                        "tags": "\ud83d\udc42"
+                    },
+                    "action_type": "TagDatasetAction",
+                    "output_name": "EAR_pdf"
+                }
+            },
             "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/erga_ear/make_ear/26.11.16+galaxy0",
             "tool_shed_repository": {
                 "changeset_revision": "743f687633f3",
@@ -4014,6 +4067,6 @@
     "tags": [
         "name:ERGA"
     ],
-    "uuid": "28c7714e-31f9-4058-b804-ff4017162925",
-    "version": 4
+    "uuid": "d9256433-c68f-48c4-bf52-978a9f421352",
+    "version": 9
 }
