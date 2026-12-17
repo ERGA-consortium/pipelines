@@ -666,8 +666,8 @@
             "name": "Download assembly from NCBI",
             "outputs": [],
             "position": {
-                "left": 409.43443914588397,
-                "top": 785.9181456527627
+                "left": 409.6312521812661,
+                "top": 786.3313769925217
             },
             "subworkflow": {
                 "a_galaxy_workflow": "true",
@@ -6296,6 +6296,6 @@
     "tags": [
         "name:ERGA"
     ],
-    "uuid": "5dff1c93-9cc0-45e5-b732-d1322e7d83c6",
-    "version": 3
+    "uuid": "9641799d-0997-400a-8e4f-5c6c8259b184",
+    "version": 4
 }
