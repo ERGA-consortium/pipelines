@@ -44,7 +44,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "5fa04673-7335-4693-ac6c-d5ef5739662d",
+            "uuid": "940166e3-8c7e-4caa-a448-664be4c10d6c",
             "when": null,
             "workflow_outputs": []
         },
@@ -71,7 +71,7 @@
             "tool_state": "{\"default\": \"eukaryota_odb10\", \"multiple\": false, \"validators\": [], \"restrictions\": [\"eukaryota_odb10\", \"aconoidasida_odb10\", \"actinopterygii_odb10\", \"agaricales_odb10\", \"agaricomycetes_odb10\", \"alveolata_odb10\", \"apicomplexa_odb10\", \"arachnida_odb10\", \"arthropoda_odb10\", \"ascomycota_odb10\", \"aves_odb10\", \"basidiomycota_odb10\", \"boletales_odb10\", \"brassicales_odb10\", \"capnodiales_odb10\", \"carnivora_odb10\", \"cetartiodactyla_odb10\", \"chaetothyriales_odb10\", \"chlorophyta_odb10\", \"coccidia_odb10\", \"cyprinodontiformes_odb10\", \"diptera_odb10\", \"dothideomycetes_odb10\", \"embryophyta_odb10\", \"endopterygota_odb10\", \"euarchontoglires_odb10\", \"eudicots_odb10\", \"euglenozoa_odb10\", \"eurotiales_odb10\", \"eurotiomycetes_odb10\", \"eutheria_odb10\", \"fabales_odb10\", \"fungi_odb10\", \"glires_odb10\", \"glomerellales_odb10\", \"helotiales_odb10\", \"hemiptera_odb10\", \"hymenoptera_odb10\", \"hypocreales_odb10\", \"insecta_odb10\", \"leotiomycetes_odb10\", \"lepidoptera_odb10\", \"liliopsida_odb10\", \"mammalia_odb10\", \"metazoa_odb10\", \"microsporidia_odb10\", \"mollusca_odb10\", \"mucorales_odb10\", \"mucoromycota_odb10\", \"nematoda_odb10\", \"onygenales_odb10\", \"passeriformes_odb10\", \"plasmodium_odb10\", \"pleosporales_odb10\", \"poales_odb10\", \"polyporales_odb10\", \"primates_odb10\", \"saccharomycetes_odb10\", \"sauropsida_odb10\", \"solanales_odb10\", \"sordariomycetes_odb10\", \"stramenopiles_odb10\", \"tetrapoda_odb10\", \"tremellomycetes_odb10\", \"vertebrata_odb10\", \"viridiplantae_odb10\"], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "55fc627b-5903-48da-8764-42fb77b2a7c5",
+            "uuid": "4d026496-4089-4ea8-a77b-952582295ce9",
             "when": null,
             "workflow_outputs": []
         },
@@ -98,7 +98,7 @@
             "tool_state": "{\"default\": 0, \"validators\": [], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "2c232c85-2fd6-4c4f-a3f1-6eb17961d5bc",
+            "uuid": "ee5a6657-3b86-4a3e-b3a0-42af9cb525d4",
             "when": null,
             "workflow_outputs": []
         },
@@ -125,7 +125,7 @@
             "tool_state": "{\"default\": 2, \"validators\": [], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "7db12caf-b9c4-476b-a443-8a520bce82b8",
+            "uuid": "aecfc0a3-7e44-4b9a-9fe3-2f7c3e3068ee",
             "when": null,
             "workflow_outputs": []
         },
@@ -152,7 +152,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "5dfb67d5-29f8-43df-a396-48bbfb3a1f4b",
+            "uuid": "36fc57be-89bf-4d18-b683-9a8290766d29",
             "when": null,
             "workflow_outputs": []
         },
@@ -179,7 +179,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "3d35df4b-ddf2-4b50-babf-da7b4a341607",
+            "uuid": "35ec3941-eb61-45f1-a5bf-6802230947e3",
             "when": null,
             "workflow_outputs": []
         },
@@ -206,7 +206,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "8ced1155-f593-49da-b111-47324b867ba0",
+            "uuid": "41f26732-18c1-4eb9-93ed-feffc2fa68f5",
             "when": null,
             "workflow_outputs": []
         },
@@ -233,7 +233,7 @@
             "tool_state": "{\"optional\": true, \"format\": [\"fasta.gz\"], \"tag\": \"\"}",
             "tool_version": null,
             "type": "data_input",
-            "uuid": "d8c5ac0f-4e16-4775-86bf-870948b64ad0",
+            "uuid": "03bc9723-7a61-4337-b842-3bb18896a3f6",
             "when": null,
             "workflow_outputs": []
         },
@@ -260,7 +260,7 @@
             "tool_state": "{\"optional\": true, \"format\": [\"fasta.gz\"], \"tag\": \"\"}",
             "tool_version": null,
             "type": "data_input",
-            "uuid": "73cfadb5-709b-4b57-874a-c85bad13a9bd",
+            "uuid": "675a9120-c71e-4b01-a48c-16bb6532f447",
             "when": null,
             "workflow_outputs": []
         },
@@ -287,7 +287,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "c5fd357b-f728-4e35-a4f4-941980852baf",
+            "uuid": "2e1a10ff-7e0a-4b04-a20e-96aa0dc2b30d",
             "when": null,
             "workflow_outputs": []
         },
@@ -314,7 +314,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "a6a23a20-99af-4bbb-bda6-3752b811c032",
+            "uuid": "92eb19d9-8f54-4826-8e10-167d1bf83aed",
             "when": null,
             "workflow_outputs": []
         },
@@ -341,7 +341,7 @@
             "tool_state": "{\"optional\": true, \"tag\": \"\", \"collection_type\": \"list\", \"fields\": null, \"column_definitions\": null}",
             "tool_version": null,
             "type": "data_collection_input",
-            "uuid": "7a99c72b-99c0-43f1-b2d4-1df8ed940a54",
+            "uuid": "ca5facde-1951-40cf-abf4-77bb52af9351",
             "when": null,
             "workflow_outputs": []
         },
@@ -368,7 +368,7 @@
             "tool_state": "{\"default\": \"map-hifi\", \"multiple\": false, \"validators\": [], \"restrictions\": [\"map-hifi\", \"map-ont\"], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "1b0b1453-e52c-4f40-8b22-9950d63fdae8",
+            "uuid": "5a5e3df6-a73b-484b-846a-544ba31e1934",
             "when": null,
             "workflow_outputs": []
         },
@@ -395,7 +395,7 @@
             "tool_state": "{\"default\": 31, \"validators\": [{\"min\": 21, \"max\": null, \"negate\": false, \"type\": \"in_range\"}], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "347ec064-1d87-4b9e-99ae-4d52bff9fa20",
+            "uuid": "5c198f9a-3cc5-42c0-a737-aaaa76fb9b0f",
             "when": null,
             "workflow_outputs": []
         },
@@ -422,7 +422,7 @@
             "tool_state": "{\"default\": false, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "1a6c16f8-1ec6-491b-a3ad-7dc8e4e52525",
+            "uuid": "9f0e1aff-534a-4f75-a55d-73ed222a8395",
             "when": null,
             "workflow_outputs": []
         },
@@ -449,7 +449,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "f0e9cd1d-c993-4904-bf73-0be382db2786",
+            "uuid": "becfe1ad-d900-435e-bbe0-cdc52472f9d2",
             "when": null,
             "workflow_outputs": []
         },
@@ -476,7 +476,7 @@
             "tool_state": "{\"default\": false, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "04c5257d-fc60-4b86-aa87-85765c733aa2",
+            "uuid": "ccd2f11a-2585-4fae-854e-b514bd70438a",
             "when": null,
             "workflow_outputs": []
         },
@@ -503,7 +503,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "f40dae04-0a49-4009-9b12-499b984f5dd1",
+            "uuid": "e5e2ab74-fec6-4fb1-9b84-ef22d368e6fa",
             "when": null,
             "workflow_outputs": []
         },
@@ -530,7 +530,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "d0e5d27c-9bc0-4aee-a933-cf2fccb64ad5",
+            "uuid": "0a81728f-a664-4bae-9d91-0153c291d954",
             "when": null,
             "workflow_outputs": []
         },
@@ -557,7 +557,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "5cff8cca-9d77-4e64-a640-ac64d997a7cc",
+            "uuid": "0c6096ba-983a-423e-864a-abf2550c3334",
             "when": null,
             "workflow_outputs": []
         },
@@ -584,7 +584,7 @@
             "tool_state": "{\"optional\": true, \"tag\": \"\", \"collection_type\": \"list\", \"fields\": null, \"column_definitions\": null}",
             "tool_version": null,
             "type": "data_collection_input",
-            "uuid": "8027f234-8c19-4405-9d54-2e51824dd5ad",
+            "uuid": "67d6390f-de5d-4b32-b078-74c940c5bca9",
             "when": null,
             "workflow_outputs": []
         },
@@ -611,7 +611,7 @@
             "tool_state": "{\"optional\": true, \"tag\": \"\", \"collection_type\": \"list\", \"fields\": null, \"column_definitions\": null}",
             "tool_version": null,
             "type": "data_collection_input",
-            "uuid": "f6a56ab1-5219-4afe-8f66-5927d4ed4518",
+            "uuid": "6625f006-1b10-4073-ac65-29c01254403d",
             "when": null,
             "workflow_outputs": []
         },
@@ -638,7 +638,7 @@
             "tool_state": "{\"default\": 0, \"validators\": [{\"min\": 0, \"max\": null, \"negate\": false, \"type\": \"in_range\"}], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "a8cb3709-d8d4-466e-a7d3-715da1818a56",
+            "uuid": "264b4fc3-95c1-4405-8371-ee9ff2a56076",
             "when": null,
             "workflow_outputs": []
         },
@@ -646,11 +646,6 @@
             "annotation": "Hap1/Pri. Skipped when 'Download assembly from NCBI?' is false",
             "id": 23,
             "input_connections": {
-                "Download assembly from NCBI?": {
-                    "id": 4,
-                    "input_subworkflow_step_id": 1,
-                    "output_name": "output"
-                },
                 "NCBI Genome assembly accession code": {
                     "id": 5,
                     "input_subworkflow_step_id": 0,
@@ -709,37 +704,10 @@
                         "workflow_outputs": []
                     },
                     "1": {
-                        "annotation": "Extract dataset only runs when this is true (the whole download is skipped when false)",
-                        "content_id": null,
-                        "errors": null,
-                        "id": 1,
-                        "input_connections": {},
-                        "inputs": [
-                            {
-                                "description": "Extract dataset only runs when this is true (the whole download is skipped when false)",
-                                "name": "Download assembly from NCBI?"
-                            }
-                        ],
-                        "label": "Download assembly from NCBI?",
-                        "name": "Input parameter",
-                        "outputs": [],
-                        "position": {
-                            "left": 0,
-                            "top": 450
-                        },
-                        "tool_id": null,
-                        "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
-                        "tool_version": null,
-                        "type": "parameter_input",
-                        "uuid": "7a78e863-6ea4-46a5-bc2e-4599786f9b8e",
-                        "when": null,
-                        "workflow_outputs": []
-                    },
-                    "2": {
                         "annotation": "",
                         "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/ncbi_datasets/datasets_download_genome/18.41.1+galaxy0",
                         "errors": null,
-                        "id": 2,
+                        "id": 1,
                         "input_connections": {
                             "query|subcommand|text_or_file|accession": {
                                 "id": 0,
@@ -790,14 +758,14 @@
                         "when": null,
                         "workflow_outputs": []
                     },
-                    "3": {
+                    "2": {
                         "annotation": "",
                         "content_id": "__FLATTEN__",
                         "errors": null,
-                        "id": 3,
+                        "id": 2,
                         "input_connections": {
                             "input": {
-                                "id": 2,
+                                "id": 1,
                                 "output_name": "genome_fasta"
                             }
                         },
@@ -830,28 +798,24 @@
                         "when": null,
                         "workflow_outputs": []
                     },
-                    "4": {
-                        "annotation": "",
-                        "content_id": "__EXTRACT_DATASET__",
+                    "3": {
+                        "annotation": "The downloaded assembly file as one dataset. Replaces 'Extract dataset', which cannot be skipped cleanly when the download switch is off.",
+                        "content_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.11+galaxy0",
                         "errors": null,
-                        "id": 4,
+                        "id": 3,
                         "input_connections": {
-                            "input": {
-                                "id": 3,
-                                "output_name": "output"
-                            },
-                            "when": {
-                                "id": 1,
+                            "inputs": {
+                                "id": 2,
                                 "output_name": "output"
                             }
                         },
                         "inputs": [],
-                        "label": null,
-                        "name": "Extract dataset",
+                        "label": "Assembly (single file)",
+                        "name": "Concatenate datasets",
                         "outputs": [
                             {
-                                "name": "output",
-                                "type": "data"
+                                "name": "out_file1",
+                                "type": "input"
                             }
                         ],
                         "position": {
@@ -859,38 +823,44 @@
                             "top": 399.5690523349164
                         },
                         "post_job_actions": {
-                            "ChangeDatatypeActionoutput": {
+                            "ChangeDatatypeActionout_file1": {
                                 "action_arguments": {
                                     "newtype": "fasta.gz"
                                 },
                                 "action_type": "ChangeDatatypeAction",
-                                "output_name": "output"
+                                "output_name": "out_file1"
                             },
-                            "HideDatasetActionoutput": {
+                            "HideDatasetActionout_file1": {
                                 "action_arguments": {},
                                 "action_type": "HideDatasetAction",
-                                "output_name": "output"
+                                "output_name": "out_file1"
                             },
-                            "TagDatasetActionoutput": {
+                            "TagDatasetActionout_file1": {
                                 "action_arguments": {
                                     "tags": "genome_asm"
                                 },
                                 "action_type": "TagDatasetAction",
-                                "output_name": "output"
+                                "output_name": "out_file1"
                             }
                         },
-                        "tool_id": "__EXTRACT_DATASET__",
-                        "tool_state": "{\"input\": {\"__class__\": \"ConnectedValue\"}, \"which\": {\"which_dataset\": \"first\", \"__current_case__\": 0}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+                        "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.11+galaxy0",
+                        "tool_shed_repository": {
+                            "changeset_revision": "30b60202d990",
+                            "name": "text_processing",
+                            "owner": "bgruening",
+                            "tool_shed": "toolshed.g2.bx.psu.edu"
+                        },
+                        "tool_state": "{\"inputs\": {\"__class__\": \"ConnectedValue\"}, \"queries\": [], \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
                         "tool_uuid": null,
-                        "tool_version": "1.0.2",
+                        "tool_version": "9.11+galaxy0",
                         "type": "tool",
-                        "uuid": "53b2b226-cd9a-422b-8ce4-0a3b4ac64412",
-                        "when": "$(inputs.when)",
+                        "uuid": "a32ae288-12d9-426f-8999-31511555514d",
+                        "when": null,
                         "workflow_outputs": [
                             {
                                 "label": "assembly",
-                                "output_name": "output",
-                                "uuid": "f7540b1f-a3ff-4906-a5a5-3e80ce79ac58"
+                                "output_name": "out_file1",
+                                "uuid": "3b0042c8-e529-4d47-918c-189a279533ff"
                             }
                         ]
                     }
@@ -900,7 +870,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "da6a6969-82b0-436e-9a62-57cc6db83edb",
+            "uuid": "7f2ff4f7-bc5e-49fb-b18a-104926d68731",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -908,11 +878,6 @@
             "annotation": "Hap2/Alt. Skipped when 'Download assembly from NCBI?' is false",
             "id": 24,
             "input_connections": {
-                "Download assembly from NCBI?": {
-                    "id": 4,
-                    "input_subworkflow_step_id": 1,
-                    "output_name": "output"
-                },
                 "NCBI Genome assembly accession code": {
                     "id": 6,
                     "input_subworkflow_step_id": 0,
@@ -971,37 +936,10 @@
                         "workflow_outputs": []
                     },
                     "1": {
-                        "annotation": "Extract dataset only runs when this is true (the whole download is skipped when false)",
-                        "content_id": null,
-                        "errors": null,
-                        "id": 1,
-                        "input_connections": {},
-                        "inputs": [
-                            {
-                                "description": "Extract dataset only runs when this is true (the whole download is skipped when false)",
-                                "name": "Download assembly from NCBI?"
-                            }
-                        ],
-                        "label": "Download assembly from NCBI?",
-                        "name": "Input parameter",
-                        "outputs": [],
-                        "position": {
-                            "left": 0,
-                            "top": 450
-                        },
-                        "tool_id": null,
-                        "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
-                        "tool_version": null,
-                        "type": "parameter_input",
-                        "uuid": "b60d439f-4c03-45fb-9e75-2e82c5fa53a8",
-                        "when": null,
-                        "workflow_outputs": []
-                    },
-                    "2": {
                         "annotation": "",
                         "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/ncbi_datasets/datasets_download_genome/18.41.1+galaxy0",
                         "errors": null,
-                        "id": 2,
+                        "id": 1,
                         "input_connections": {
                             "query|subcommand|text_or_file|accession": {
                                 "id": 0,
@@ -1052,14 +990,14 @@
                         "when": null,
                         "workflow_outputs": []
                     },
-                    "3": {
+                    "2": {
                         "annotation": "",
                         "content_id": "__FLATTEN__",
                         "errors": null,
-                        "id": 3,
+                        "id": 2,
                         "input_connections": {
                             "input": {
-                                "id": 2,
+                                "id": 1,
                                 "output_name": "genome_fasta"
                             }
                         },
@@ -1092,28 +1030,24 @@
                         "when": null,
                         "workflow_outputs": []
                     },
-                    "4": {
-                        "annotation": "",
-                        "content_id": "__EXTRACT_DATASET__",
+                    "3": {
+                        "annotation": "The downloaded assembly file as one dataset. Replaces 'Extract dataset', which cannot be skipped cleanly when the download switch is off.",
+                        "content_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.11+galaxy0",
                         "errors": null,
-                        "id": 4,
+                        "id": 3,
                         "input_connections": {
-                            "input": {
-                                "id": 3,
-                                "output_name": "output"
-                            },
-                            "when": {
-                                "id": 1,
+                            "inputs": {
+                                "id": 2,
                                 "output_name": "output"
                             }
                         },
                         "inputs": [],
-                        "label": null,
-                        "name": "Extract dataset",
+                        "label": "Assembly (single file)",
+                        "name": "Concatenate datasets",
                         "outputs": [
                             {
-                                "name": "output",
-                                "type": "data"
+                                "name": "out_file1",
+                                "type": "input"
                             }
                         ],
                         "position": {
@@ -1121,38 +1055,44 @@
                             "top": 399.5690523349164
                         },
                         "post_job_actions": {
-                            "ChangeDatatypeActionoutput": {
+                            "ChangeDatatypeActionout_file1": {
                                 "action_arguments": {
                                     "newtype": "fasta.gz"
                                 },
                                 "action_type": "ChangeDatatypeAction",
-                                "output_name": "output"
+                                "output_name": "out_file1"
                             },
-                            "HideDatasetActionoutput": {
+                            "HideDatasetActionout_file1": {
                                 "action_arguments": {},
                                 "action_type": "HideDatasetAction",
-                                "output_name": "output"
+                                "output_name": "out_file1"
                             },
-                            "TagDatasetActionoutput": {
+                            "TagDatasetActionout_file1": {
                                 "action_arguments": {
                                     "tags": "genome_asm"
                                 },
                                 "action_type": "TagDatasetAction",
-                                "output_name": "output"
+                                "output_name": "out_file1"
                             }
                         },
-                        "tool_id": "__EXTRACT_DATASET__",
-                        "tool_state": "{\"input\": {\"__class__\": \"ConnectedValue\"}, \"which\": {\"which_dataset\": \"first\", \"__current_case__\": 0}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+                        "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.11+galaxy0",
+                        "tool_shed_repository": {
+                            "changeset_revision": "30b60202d990",
+                            "name": "text_processing",
+                            "owner": "bgruening",
+                            "tool_shed": "toolshed.g2.bx.psu.edu"
+                        },
+                        "tool_state": "{\"inputs\": {\"__class__\": \"ConnectedValue\"}, \"queries\": [], \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
                         "tool_uuid": null,
-                        "tool_version": "1.0.2",
+                        "tool_version": "9.11+galaxy0",
                         "type": "tool",
-                        "uuid": "53b2b226-cd9a-422b-8ce4-0a3b4ac64412",
-                        "when": "$(inputs.when)",
+                        "uuid": "2f831548-51bd-432e-a4a2-880f7cdb8de8",
+                        "when": null,
                         "workflow_outputs": [
                             {
                                 "label": "assembly",
-                                "output_name": "output",
-                                "uuid": "f7540b1f-a3ff-4906-a5a5-3e80ce79ac58"
+                                "output_name": "out_file1",
+                                "uuid": "25efc05a-d4e2-402d-92ad-6fd8d5dbe3df"
                             }
                         ]
                     }
@@ -1162,7 +1102,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "a5694bfc-b5b3-482b-bfeb-ae969f57e33d",
+            "uuid": "80024a26-cc20-4789-add5-91dbf5690410",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1357,7 +1297,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "3ac3ed84-4bbb-4368-9125-f6d6ad14be47",
+            "uuid": "acd38d9a-e172-4b5a-8b9d-afa5d3d714b4",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1474,7 +1414,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "188d3e3d-a3bb-4150-9e01-f310e7e197ee",
+            "uuid": "395fa27e-5522-446e-85c4-f69af87f13c0",
             "when": "$(!inputs.when)",
             "workflow_outputs": []
         },
@@ -1533,7 +1473,7 @@
             "tool_uuid": null,
             "tool_version": "0.1.0",
             "type": "tool",
-            "uuid": "340e6367-8bc3-4d0a-9f56-c7108ee0a9d7",
+            "uuid": "878e7b70-1199-4508-b896-fc1e186e96b1",
             "when": null,
             "workflow_outputs": []
         },
@@ -1592,7 +1532,7 @@
             "tool_uuid": null,
             "tool_version": "0.1.0",
             "type": "tool",
-            "uuid": "d8e55e24-f4c2-4d10-9d42-8f1358c3a3d1",
+            "uuid": "60f6b453-a35c-4847-8c94-63caceec7b6c",
             "when": null,
             "workflow_outputs": []
         },
@@ -1649,7 +1589,7 @@
             "tool_uuid": null,
             "tool_version": "0.1.0",
             "type": "tool",
-            "uuid": "930d7623-8f52-41aa-88ba-bf346313a89f",
+            "uuid": "8e4bd935-f550-4725-98bd-9b72e9871129",
             "when": null,
             "workflow_outputs": []
         },
@@ -1715,7 +1655,7 @@
             "tool_uuid": null,
             "tool_version": "6.1.0+galaxy2",
             "type": "tool",
-            "uuid": "e28b54e9-b876-4adc-9b6f-c3d7e6a8d85b",
+            "uuid": "03a9e8a2-8894-4b44-8136-61ef478a2c5a",
             "when": null,
             "workflow_outputs": []
         },
@@ -1784,7 +1724,7 @@
             "tool_uuid": null,
             "tool_version": "0.5.5+galaxy2",
             "type": "tool",
-            "uuid": "18c802aa-f061-4659-a7be-053eddf0af4d",
+            "uuid": "36667759-b68e-41e8-9881-1e3ee4402f81",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1832,7 +1772,7 @@
             "tool_uuid": null,
             "tool_version": "1.3.11+galaxy2",
             "type": "tool",
-            "uuid": "b54646e0-dd49-4741-965f-503867243d1a",
+            "uuid": "876692b0-1121-494a-987c-5fb2b6f20dba",
             "when": null,
             "workflow_outputs": []
         },
@@ -1880,7 +1820,7 @@
             "tool_uuid": null,
             "tool_version": "1.3.11+galaxy2",
             "type": "tool",
-            "uuid": "e8c02202-feb7-4cc0-a0ce-63f8455eb7e6",
+            "uuid": "70ae254e-f34f-4323-90e1-3d05c64629d3",
             "when": null,
             "workflow_outputs": []
         },
@@ -1949,7 +1889,7 @@
             "tool_uuid": null,
             "tool_version": "0.5.5+galaxy2",
             "type": "tool",
-            "uuid": "7af8a840-0d0b-421d-93c7-a24fa950a960",
+            "uuid": "34b567c1-291b-4dc7-8b86-3b1e1f398303",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1987,8 +1927,8 @@
                 }
             ],
             "position": {
-                "left": 1190.4578929807024,
-                "top": 1632.340409028012
+                "left": 1190.203125,
+                "top": 1632.078125
             },
             "post_job_actions": {
                 "HideDatasetActionbusco_table": {
@@ -2015,7 +1955,7 @@
             "tool_uuid": null,
             "tool_version": "6.1.0+galaxy2",
             "type": "tool",
-            "uuid": "31928110-e458-4427-b9bc-69534b6fb6f7",
+            "uuid": "01229de9-fee6-44a3-b521-5adb2bdae287",
             "when": null,
             "workflow_outputs": []
         },
@@ -2276,11 +2216,6 @@
                         "annotation": "Skipped when 'Download Hi-C reads from NCBI?' is false",
                         "id": 7,
                         "input_connections": {
-                            "Download Hi-C reads from NCBI?": {
-                                "id": 2,
-                                "input_subworkflow_step_id": 1,
-                                "output_name": "output"
-                            },
                             "NCBI Hi-C reads accession code": {
                                 "id": 3,
                                 "input_subworkflow_step_id": 0,
@@ -2339,37 +2274,10 @@
                                     "workflow_outputs": []
                                 },
                                 "1": {
-                                    "annotation": "Unzip only runs when this is true (the whole download is skipped when false)",
-                                    "content_id": null,
-                                    "errors": null,
-                                    "id": 1,
-                                    "input_connections": {},
-                                    "inputs": [
-                                        {
-                                            "description": "Unzip only runs when this is true (the whole download is skipped when false)",
-                                            "name": "Download Hi-C reads from NCBI?"
-                                        }
-                                    ],
-                                    "label": "Download Hi-C reads from NCBI?",
-                                    "name": "Input parameter",
-                                    "outputs": [],
-                                    "position": {
-                                        "left": 0,
-                                        "top": 450
-                                    },
-                                    "tool_id": null,
-                                    "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
-                                    "tool_version": null,
-                                    "type": "parameter_input",
-                                    "uuid": "4f94db56-e59c-461d-bde0-a4c8cf388c0c",
-                                    "when": null,
-                                    "workflow_outputs": []
-                                },
-                                "2": {
                                     "annotation": "",
                                     "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/sra_tools/fasterq_dump/3.1.1+galaxy2",
                                     "errors": null,
-                                    "id": 2,
+                                    "id": 1,
                                     "input_connections": {
                                         "input|accession": {
                                             "id": 0,
@@ -2443,19 +2351,15 @@
                                     "when": null,
                                     "workflow_outputs": []
                                 },
-                                "3": {
+                                "2": {
                                     "annotation": "",
                                     "content_id": "__UNZIP_COLLECTION__",
                                     "errors": null,
-                                    "id": 3,
+                                    "id": 2,
                                     "input_connections": {
                                         "input": {
-                                            "id": 2,
-                                            "output_name": "list_paired"
-                                        },
-                                        "when": {
                                             "id": 1,
-                                            "output_name": "output"
+                                            "output_name": "list_paired"
                                         }
                                     },
                                     "inputs": [],
@@ -2493,17 +2397,17 @@
                                     "tool_version": "1.0.0",
                                     "type": "tool",
                                     "uuid": "d52f1647-81e3-472c-ae0e-a92fcc00fee2",
-                                    "when": "$(inputs.when)",
+                                    "when": null,
                                     "workflow_outputs": []
                                 },
-                                "4": {
+                                "3": {
                                     "annotation": "All forward (R1) Hi-C read files of the downloaded run(s) concatenated into one dataset (cat)",
                                     "content_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.11+galaxy0",
                                     "errors": null,
-                                    "id": 4,
+                                    "id": 3,
                                     "input_connections": {
                                         "inputs": {
-                                            "id": 3,
+                                            "id": 2,
                                             "output_name": "forward"
                                         }
                                     },
@@ -2548,14 +2452,14 @@
                                         }
                                     ]
                                 },
-                                "5": {
+                                "4": {
                                     "annotation": "All reverse (R2) Hi-C read files of the downloaded run(s) concatenated into one dataset (cat)",
                                     "content_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.11+galaxy0",
                                     "errors": null,
-                                    "id": 5,
+                                    "id": 4,
                                     "input_connections": {
                                         "inputs": {
-                                            "id": 3,
+                                            "id": 2,
                                             "output_name": "reverse"
                                         }
                                     },
@@ -4631,7 +4535,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "b3714027-2f55-4797-9ca3-b35b7a1bb3c2",
+            "uuid": "dfd93dcd-98de-4cc5-8fd2-5a25e0e9548c",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -4686,7 +4590,7 @@
             "tool_uuid": null,
             "tool_version": "1.3+galaxy6",
             "type": "tool",
-            "uuid": "c2ca10ef-2cef-4554-a0b8-f61a52b03b98",
+            "uuid": "0d1885d4-6352-4580-a32c-5d3251fb6743",
             "when": null,
             "workflow_outputs": []
         },
@@ -5379,7 +5283,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "e9f64419-5b9a-4fa4-9deb-ad59a2b98bd8",
+            "uuid": "04d2b565-66b3-4bde-83a4-f3f4a09b38e0",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -6072,7 +5976,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "7ece279f-cffc-41e9-ae63-52dedc61969a",
+            "uuid": "07956778-f771-41cf-8912-8708e741c4c1",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -6166,7 +6070,7 @@
             "tool_uuid": null,
             "tool_version": "1.3+galaxy4",
             "type": "tool",
-            "uuid": "147d9cb6-3a6d-43c1-b1a1-d2f3f4d9a854",
+            "uuid": "74dada07-b93e-4cb2-b6f6-337acd0c6ffd",
             "when": null,
             "workflow_outputs": []
         },
@@ -6217,7 +6121,7 @@
             "tool_uuid": null,
             "tool_version": "1.3+galaxy6",
             "type": "tool",
-            "uuid": "fd60c534-cc0c-41a5-a66b-514930f51b22",
+            "uuid": "31b6ee19-8035-4ab4-9250-5e034b98f8ab",
             "when": null,
             "workflow_outputs": []
         },
@@ -6295,7 +6199,7 @@
             "tool_uuid": null,
             "tool_version": "0.2.5+galaxy3",
             "type": "tool",
-            "uuid": "454566d0-c84e-4e94-b97e-976dffe39de3",
+            "uuid": "99709410-dad7-495d-a264-cbadca814145",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -6384,7 +6288,7 @@
             "tool_uuid": null,
             "tool_version": "2.1.0+galaxy0",
             "type": "tool",
-            "uuid": "f2ca791d-cffe-48c8-9832-6faedb5bad2b",
+            "uuid": "95e39a70-d49f-4ec3-8424-fa249bf583ca",
             "when": null,
             "workflow_outputs": []
         }
@@ -6392,6 +6296,6 @@
     "tags": [
         "name:ERGA"
     ],
-    "uuid": "27c7c633-f179-4d68-b2fe-f70b9091a6ff",
-    "version": 4
+    "uuid": "5dff1c93-9cc0-45e5-b732-d1322e7d83c6",
+    "version": 3
 }
