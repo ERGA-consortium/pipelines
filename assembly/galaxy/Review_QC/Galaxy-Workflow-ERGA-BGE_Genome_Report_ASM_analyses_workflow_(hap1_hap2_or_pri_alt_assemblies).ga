@@ -1,6 +1,6 @@
 {
     "a_galaxy_workflow": "true",
-    "annotation": "The workflow requires the following:\n\n- Species name (only needed if the FCS-GX contamination screen is switched on)\n- Species Taxonomy ID number (only needed for the contamination blob plots)\n- BUSCO Lineage\n- Expected ploidy\n- NCBI Genome assembly accession codes for Hap1/Pri and Hap2/Alt (or the assemblies already in your history)\n- WGS accurate reads accession code(s) (or the reads already in your history) and the k-mer length\n- NCBI HiC reads accession code(s) (or the HiC reads already in your history)\n\nOptional switches: Smudgeplot, FCS-GX contamination screen, contamination blob plots and HiC heatmaps (the HiC mapping quality threshold can also be set).\n\nThe workflow will get the data (from NCBI or from your history) and process it to generate, for the Hap1/Pri and Hap2/Alt assemblies: genome profiling (GenomeScope, Smudgeplot -optional-), assembly stats (gfastats), Merqury stats (QV, completeness), BUSCO, snail plot, contamination blob plot (BlobToolKit, plus FCS-GX -optional-), and HiC heatmaps (25, 50 and 100 kb bins) with the chromap mapping summaries.",
+    "annotation": "",
     "comments": [],
     "creator": [
         {
@@ -6392,6 +6392,6 @@
     "tags": [
         "name:ERGA"
     ],
-    "uuid": "61ee9558-e7c5-481e-91ec-ef14d9ed6546",
-    "version": 3
+    "uuid": "27c7c633-f179-4d68-b2fe-f70b9091a6ff",
+    "version": 4
 }
