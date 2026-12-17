@@ -1,6 +1,6 @@
 {
     "a_galaxy_workflow": "true",
-    "annotation": "",
+    "annotation": "The workflow requires the following:\n\n- Species name (only needed if the FCS-GX contamination screen is switched on)\n- Species Taxonomy ID number (only needed for the contamination blob plots)\n- BUSCO Lineage\n- Expected ploidy\n- NCBI Genome assembly accession codes for Hap1/Pri and Hap2/Alt (or the assemblies already in your history)\n- WGS accurate reads accession code(s) (or the reads already in your history) and the k-mer length\n- NCBI HiC reads accession code(s) (or the HiC reads already in your history)\n\nOptional switches: Smudgeplot, FCS-GX contamination screen, contamination blob plots and HiC heatmaps (the HiC mapping quality threshold can also be set).\n\nThe workflow will get the data (from NCBI or from your history) and process it to generate, for the Hap1/Pri and Hap2/Alt assemblies: genome profiling (GenomeScope, Smudgeplot -optional-), assembly stats (gfastats), Merqury stats (QV, completeness), BUSCO, snail plot, contamination blob plot (BlobToolKit, plus FCS-GX -optional-), and HiC heatmaps (25, 50 and 100 kb bins) with the chromap mapping summaries.",
     "comments": [],
     "creator": [
         {
@@ -22,14 +22,14 @@
     },
     "steps": {
         "0": {
-            "annotation": "Scientific name, e.g. Elephas maximus. Required by EAR (used for the GoaT lookup)",
+            "annotation": "Scientific name, e.g. Elephas maximus. Only needed if the FCS-GX contamination screen is switched on; otherwise leave the placeholder.",
             "content_id": null,
             "errors": null,
             "id": 0,
             "input_connections": {},
             "inputs": [
                 {
-                    "description": "Scientific name, e.g. Elephas maximus. Required by EAR (used for the GoaT lookup)",
+                    "description": "Scientific name, e.g. Elephas maximus. Only needed if the FCS-GX contamination screen is switched on; otherwise leave the placeholder.",
                     "name": "Species name"
                 }
             ],
@@ -41,10 +41,10 @@
                 "top": 0
             },
             "tool_id": null,
-            "tool_state": "{\"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
+            "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "50be8617-126b-4976-b652-49a7651c8a87",
+            "uuid": "58b173b9-d42e-4d90-ad60-7f880d86c386",
             "when": null,
             "workflow_outputs": []
         },
@@ -71,19 +71,19 @@
             "tool_state": "{\"default\": \"eukaryota_odb10\", \"multiple\": false, \"validators\": [], \"restrictions\": [\"eukaryota_odb10\", \"aconoidasida_odb10\", \"actinopterygii_odb10\", \"agaricales_odb10\", \"agaricomycetes_odb10\", \"alveolata_odb10\", \"apicomplexa_odb10\", \"arachnida_odb10\", \"arthropoda_odb10\", \"ascomycota_odb10\", \"aves_odb10\", \"basidiomycota_odb10\", \"boletales_odb10\", \"brassicales_odb10\", \"capnodiales_odb10\", \"carnivora_odb10\", \"cetartiodactyla_odb10\", \"chaetothyriales_odb10\", \"chlorophyta_odb10\", \"coccidia_odb10\", \"cyprinodontiformes_odb10\", \"diptera_odb10\", \"dothideomycetes_odb10\", \"embryophyta_odb10\", \"endopterygota_odb10\", \"euarchontoglires_odb10\", \"eudicots_odb10\", \"euglenozoa_odb10\", \"eurotiales_odb10\", \"eurotiomycetes_odb10\", \"eutheria_odb10\", \"fabales_odb10\", \"fungi_odb10\", \"glires_odb10\", \"glomerellales_odb10\", \"helotiales_odb10\", \"hemiptera_odb10\", \"hymenoptera_odb10\", \"hypocreales_odb10\", \"insecta_odb10\", \"leotiomycetes_odb10\", \"lepidoptera_odb10\", \"liliopsida_odb10\", \"mammalia_odb10\", \"metazoa_odb10\", \"microsporidia_odb10\", \"mollusca_odb10\", \"mucorales_odb10\", \"mucoromycota_odb10\", \"nematoda_odb10\", \"onygenales_odb10\", \"passeriformes_odb10\", \"plasmodium_odb10\", \"pleosporales_odb10\", \"poales_odb10\", \"polyporales_odb10\", \"primates_odb10\", \"saccharomycetes_odb10\", \"sauropsida_odb10\", \"solanales_odb10\", \"sordariomycetes_odb10\", \"stramenopiles_odb10\", \"tetrapoda_odb10\", \"tremellomycetes_odb10\", \"vertebrata_odb10\", \"viridiplantae_odb10\"], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "b8e1ef5c-e46b-495c-9550-ed42a1073f94",
+            "uuid": "598a6ce4-0507-4237-ab43-b92d0701d723",
             "when": null,
             "workflow_outputs": []
         },
         "2": {
-            "annotation": "NCBI taxonomy ID of the species",
+            "annotation": "NCBI taxonomy ID of the species. Only needed for the contamination blob plots (BlobToolKit); otherwise leave 0.",
             "content_id": null,
             "errors": null,
             "id": 2,
             "input_connections": {},
             "inputs": [
                 {
-                    "description": "NCBI taxonomy ID of the species",
+                    "description": "NCBI taxonomy ID of the species. Only needed for the contamination blob plots (BlobToolKit); otherwise leave 0.",
                     "name": "Species Taxonomy ID"
                 }
             ],
@@ -95,10 +95,10 @@
                 "top": 162.1352634168844
             },
             "tool_id": null,
-            "tool_state": "{\"validators\": [], \"parameter_type\": \"integer\", \"optional\": false}",
+            "tool_state": "{\"default\": 0, \"validators\": [], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "52a9ea73-11cf-4bac-8b66-5f9ad64ea5d1",
+            "uuid": "de8b7248-3000-4b28-9869-4f1eaa32174c",
             "when": null,
             "workflow_outputs": []
         },
@@ -125,7 +125,7 @@
             "tool_state": "{\"default\": 2, \"validators\": [], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "af950c40-e1c4-42c4-87cc-c3ae2210f6e3",
+            "uuid": "48613c9b-6396-4165-bca5-aac9f9d5cd96",
             "when": null,
             "workflow_outputs": []
         },
@@ -152,7 +152,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "c0507b97-3532-49eb-98bc-42ad90999873",
+            "uuid": "5475766a-f7ee-4b1a-a342-aaccbd44b75a",
             "when": null,
             "workflow_outputs": []
         },
@@ -179,7 +179,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "138aa60e-76af-4c65-bac8-71da05ac3d59",
+            "uuid": "8f92c6e6-0a93-4053-b750-2fe798f5ba2d",
             "when": null,
             "workflow_outputs": []
         },
@@ -206,7 +206,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "f3e5abe3-9dc8-42d6-bae0-2bd72e9d53bb",
+            "uuid": "05ffe129-2a8c-4d5a-a2c5-c0c27435486c",
             "when": null,
             "workflow_outputs": []
         },
@@ -233,7 +233,7 @@
             "tool_state": "{\"optional\": true, \"format\": [\"fasta.gz\"], \"tag\": \"\"}",
             "tool_version": null,
             "type": "data_input",
-            "uuid": "b3fd77df-0bec-48e0-b0b4-e8656e83551d",
+            "uuid": "1b2f9027-17de-4c7d-af46-8ff6d84beda8",
             "when": null,
             "workflow_outputs": []
         },
@@ -260,7 +260,7 @@
             "tool_state": "{\"optional\": true, \"format\": [\"fasta.gz\"], \"tag\": \"\"}",
             "tool_version": null,
             "type": "data_input",
-            "uuid": "62e91ae4-80f3-4bc7-a870-f7738abda599",
+            "uuid": "c6fcaa7f-4b70-44ac-862f-f8ca934b821e",
             "when": null,
             "workflow_outputs": []
         },
@@ -287,7 +287,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "a172168f-c2c6-41e3-825a-083e6b11f67b",
+            "uuid": "1e1dce51-62e6-4bb4-b30d-4f06a851d6d1",
             "when": null,
             "workflow_outputs": []
         },
@@ -314,7 +314,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "6b73c7ac-b9dc-472d-bfba-e9311eec622d",
+            "uuid": "697acdd4-2411-491d-ae65-f5b358eda679",
             "when": null,
             "workflow_outputs": []
         },
@@ -341,7 +341,7 @@
             "tool_state": "{\"optional\": true, \"tag\": \"\", \"collection_type\": \"list\", \"fields\": null, \"column_definitions\": null}",
             "tool_version": null,
             "type": "data_collection_input",
-            "uuid": "1b4dbcac-2554-4e3a-9a35-23183264e4e4",
+            "uuid": "a63ab937-2bcc-47d5-864c-2c69f5616cce",
             "when": null,
             "workflow_outputs": []
         },
@@ -368,7 +368,7 @@
             "tool_state": "{\"default\": \"map-hifi\", \"multiple\": false, \"validators\": [], \"restrictions\": [\"map-hifi\", \"map-ont\"], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "0b691ad6-6d44-4975-8e0f-932ca3a345f3",
+            "uuid": "b311fbc6-205a-4bdb-abf8-df20fcb6efc9",
             "when": null,
             "workflow_outputs": []
         },
@@ -395,7 +395,7 @@
             "tool_state": "{\"default\": 31, \"validators\": [{\"min\": 21, \"max\": null, \"negate\": false, \"type\": \"in_range\"}], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "1feba32f-c3fb-4e4a-9f53-869854e19c58",
+            "uuid": "2bd1bd43-cc0f-47dc-bfc3-7b04ca80bc48",
             "when": null,
             "workflow_outputs": []
         },
@@ -422,7 +422,7 @@
             "tool_state": "{\"default\": false, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "52f762b6-b383-4069-b4e6-f4f573fd42ec",
+            "uuid": "32f1b0ec-3738-4478-b0d7-342e7cae0fc2",
             "when": null,
             "workflow_outputs": []
         },
@@ -449,7 +449,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "c6f091c5-4be2-4032-bdf7-77cb02e37270",
+            "uuid": "143c2ed4-2faf-44b9-8a37-b8598cf1a154",
             "when": null,
             "workflow_outputs": []
         },
@@ -476,7 +476,7 @@
             "tool_state": "{\"default\": false, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "deef8ee5-a172-4b7d-80a6-8c226ccf8f06",
+            "uuid": "93235b53-cac6-499f-899b-3a15c4d1cfb7",
             "when": null,
             "workflow_outputs": []
         },
@@ -503,7 +503,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "b6ef825d-04a6-47e5-81ca-4f4172132a77",
+            "uuid": "f84e40fe-86b4-4bdf-a823-e932d572300b",
             "when": null,
             "workflow_outputs": []
         },
@@ -530,7 +530,7 @@
             "tool_state": "{\"default\": true, \"validators\": [], \"parameter_type\": \"boolean\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "b9c8e3b1-e557-43eb-a290-12973768e0db",
+            "uuid": "2290863d-ab2c-43b0-b059-32f8a4b60a37",
             "when": null,
             "workflow_outputs": []
         },
@@ -557,7 +557,7 @@
             "tool_state": "{\"default\": \"not_used\", \"multiple\": false, \"validators\": [], \"parameter_type\": \"text\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "c2174985-3ae2-48c6-ad91-9d79a7ec90e4",
+            "uuid": "82355cf9-b99a-4a13-8141-0a047dfb532f",
             "when": null,
             "workflow_outputs": []
         },
@@ -584,7 +584,7 @@
             "tool_state": "{\"optional\": true, \"tag\": \"\", \"collection_type\": \"list\", \"fields\": null, \"column_definitions\": null}",
             "tool_version": null,
             "type": "data_collection_input",
-            "uuid": "a4d88292-08f0-4d1e-b683-8b84853d76f3",
+            "uuid": "d83bbea9-1e1a-4638-816f-229adf00eed8",
             "when": null,
             "workflow_outputs": []
         },
@@ -611,7 +611,7 @@
             "tool_state": "{\"optional\": true, \"tag\": \"\", \"collection_type\": \"list\", \"fields\": null, \"column_definitions\": null}",
             "tool_version": null,
             "type": "data_collection_input",
-            "uuid": "9f0560c1-4eae-4081-9042-091d47b239b8",
+            "uuid": "33f5b5d8-db27-45d7-872d-8210980536c1",
             "when": null,
             "workflow_outputs": []
         },
@@ -638,7 +638,7 @@
             "tool_state": "{\"default\": 0, \"validators\": [{\"min\": 0, \"max\": null, \"negate\": false, \"type\": \"in_range\"}], \"parameter_type\": \"integer\", \"optional\": false}",
             "tool_version": null,
             "type": "parameter_input",
-            "uuid": "1a467d51-b267-411e-af6e-dfeb92d9a2f0",
+            "uuid": "475da4e7-5620-4d57-b5ce-533948a77cc1",
             "when": null,
             "workflow_outputs": []
         },
@@ -864,7 +864,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "f5b16701-e7f8-4b21-8ddc-1e9ee2dc98e3",
+            "uuid": "2183a2a5-6558-4320-928c-f8b251903b5a",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1090,7 +1090,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "2f0aaf32-310a-41ec-acd2-0fbd1c88406e",
+            "uuid": "2f5fb58c-c717-4edd-ba77-2deeb4cb0063",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1285,7 +1285,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "0813be6a-ece4-4bc4-882c-bda9300a6c3c",
+            "uuid": "7fce9927-135e-4f42-b45a-e3554188e27b",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1402,7 +1402,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "0b4fcee1-96df-4a6c-b199-aac6df3e439c",
+            "uuid": "603c3597-c387-467e-a6b4-a5e7fedae292",
             "when": "$(!inputs.when)",
             "workflow_outputs": []
         },
@@ -1461,7 +1461,7 @@
             "tool_uuid": null,
             "tool_version": "0.1.0",
             "type": "tool",
-            "uuid": "fa459cda-286b-4d5a-94e8-1042f3821dea",
+            "uuid": "2da417a3-0a8b-4e79-997a-1120b0c2e2d2",
             "when": null,
             "workflow_outputs": []
         },
@@ -1520,7 +1520,7 @@
             "tool_uuid": null,
             "tool_version": "0.1.0",
             "type": "tool",
-            "uuid": "20102abf-08d5-4a6b-b7a1-4b640c5618b7",
+            "uuid": "98f6bf12-16dd-4269-a3f8-8b649cf83c8d",
             "when": null,
             "workflow_outputs": []
         },
@@ -1577,7 +1577,7 @@
             "tool_uuid": null,
             "tool_version": "0.1.0",
             "type": "tool",
-            "uuid": "c62058ac-247b-422e-8b6a-fab8ae7748a0",
+            "uuid": "6c3cd3c0-9787-442d-a870-cb5f07f4d2a5",
             "when": null,
             "workflow_outputs": []
         },
@@ -1615,8 +1615,8 @@
                 }
             ],
             "position": {
-                "left": 1188.4594545609834,
-                "top": 294.35634698626376
+                "left": 1188.277092575664,
+                "top": 294.16770503100537
             },
             "post_job_actions": {
                 "HideDatasetActionbusco_table": {
@@ -1643,7 +1643,7 @@
             "tool_uuid": null,
             "tool_version": "6.1.0+galaxy2",
             "type": "tool",
-            "uuid": "d37b6bcc-95c1-4433-802e-948a7549c58c",
+            "uuid": "906ae3ea-bb4d-44d7-8756-63eb2126db23",
             "when": null,
             "workflow_outputs": []
         },
@@ -1712,7 +1712,7 @@
             "tool_uuid": null,
             "tool_version": "0.5.5+galaxy2",
             "type": "tool",
-            "uuid": "26ba6641-54d8-4021-954b-9d6755448060",
+            "uuid": "6ecf3bb0-f3a3-4330-b94a-f32216aa14c3",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1760,7 +1760,7 @@
             "tool_uuid": null,
             "tool_version": "1.3.11+galaxy2",
             "type": "tool",
-            "uuid": "faf27ba3-e647-4ea4-b308-1a466db07275",
+            "uuid": "dc85d56b-dfd9-4096-880b-74514801258a",
             "when": null,
             "workflow_outputs": []
         },
@@ -1808,7 +1808,7 @@
             "tool_uuid": null,
             "tool_version": "1.3.11+galaxy2",
             "type": "tool",
-            "uuid": "a9f90ad2-66a4-4bc7-89be-191ce3988710",
+            "uuid": "726aaa7d-24d0-4224-9dfd-48efc9d95111",
             "when": null,
             "workflow_outputs": []
         },
@@ -1877,7 +1877,7 @@
             "tool_uuid": null,
             "tool_version": "0.5.5+galaxy2",
             "type": "tool",
-            "uuid": "11b65644-49e2-46f0-a01c-0139e5e3475a",
+            "uuid": "48819af8-3aba-47bb-91b2-885c5f5cd528",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -1943,7 +1943,7 @@
             "tool_uuid": null,
             "tool_version": "6.1.0+galaxy2",
             "type": "tool",
-            "uuid": "6cc6e1c9-b0a5-4115-89d0-ce3287fb420a",
+            "uuid": "ada6d3b6-23bd-4902-970c-e4c347e89a73",
             "when": null,
             "workflow_outputs": []
         },
@@ -3099,14 +3099,9 @@
                                             "action_type": "HideDatasetAction",
                                             "output_name": "mapping_out"
                                         },
-                                        "HideDatasetActionsummary_out": {
-                                            "action_arguments": {},
-                                            "action_type": "HideDatasetAction",
-                                            "output_name": "summary_out"
-                                        },
                                         "TagDatasetActionsummary_out": {
                                             "action_arguments": {
-                                                "tags": "chromap_sum"
+                                                "tags": "chromap_sum,asm1"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "summary_out"
@@ -3518,7 +3513,7 @@
                                     "post_job_actions": {
                                         "TagDatasetActionoutFileName": {
                                             "action_arguments": {
-                                                "tags": "hic_heatmap_svg,25bins"
+                                                "tags": "hic_heatmap_svg,25bins,asm1"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "outFileName"
@@ -3581,7 +3576,7 @@
                                     "post_job_actions": {
                                         "TagDatasetActionoutFileName": {
                                             "action_arguments": {
-                                                "tags": "hic_heatmap_svg,50bins"
+                                                "tags": "hic_heatmap_svg,50bins,asm1"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "outFileName"
@@ -3644,7 +3639,7 @@
                                     "post_job_actions": {
                                         "TagDatasetActionoutFileName": {
                                             "action_arguments": {
-                                                "tags": "hic_heatmap_svg,100bins"
+                                                "tags": "hic_heatmap_svg,100bins,asm1"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "outFileName"
@@ -3929,14 +3924,9 @@
                                             "action_type": "HideDatasetAction",
                                             "output_name": "mapping_out"
                                         },
-                                        "HideDatasetActionsummary_out": {
-                                            "action_arguments": {},
-                                            "action_type": "HideDatasetAction",
-                                            "output_name": "summary_out"
-                                        },
                                         "TagDatasetActionsummary_out": {
                                             "action_arguments": {
-                                                "tags": "chromap_sum"
+                                                "tags": "chromap_sum,asm2"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "summary_out"
@@ -4348,7 +4338,7 @@
                                     "post_job_actions": {
                                         "TagDatasetActionoutFileName": {
                                             "action_arguments": {
-                                                "tags": "hic_heatmap_svg,25bins"
+                                                "tags": "hic_heatmap_svg,25bins,asm2"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "outFileName"
@@ -4411,7 +4401,7 @@
                                     "post_job_actions": {
                                         "TagDatasetActionoutFileName": {
                                             "action_arguments": {
-                                                "tags": "hic_heatmap_svg,50bins"
+                                                "tags": "hic_heatmap_svg,50bins,asm2"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "outFileName"
@@ -4474,7 +4464,7 @@
                                     "post_job_actions": {
                                         "TagDatasetActionoutFileName": {
                                             "action_arguments": {
-                                                "tags": "hic_heatmap_svg,100bins"
+                                                "tags": "hic_heatmap_svg,100bins,asm2"
                                             },
                                             "action_type": "TagDatasetAction",
                                             "output_name": "outFileName"
@@ -4533,7 +4523,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "e07efd94-b0ac-45a1-9b9e-4eb3ea74aa67",
+            "uuid": "dcc5f1c9-ffdc-4348-a282-fc75897e6730",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -4588,7 +4578,7 @@
             "tool_uuid": null,
             "tool_version": "1.3+galaxy6",
             "type": "tool",
-            "uuid": "76e5e214-0c3b-4edb-8996-965ad5b4b5a7",
+            "uuid": "e3099e28-734c-4489-bc98-e54203bfb89e",
             "when": null,
             "workflow_outputs": []
         },
@@ -5172,14 +5162,14 @@
                         "post_job_actions": {
                             "TagDatasetActionblobdir": {
                                 "action_arguments": {
-                                    "tags": "blobdir_tgz"
+                                    "tags": "blobdir_tgz,asm1"
                                 },
                                 "action_type": "TagDatasetAction",
                                 "output_name": "blobdir"
                             },
                             "TagDatasetActionoutput_svg": {
                                 "action_arguments": {
-                                    "tags": "blob_plot_svg"
+                                    "tags": "blob_plot_svg,asm1"
                                 },
                                 "action_type": "TagDatasetAction",
                                 "output_name": "output_svg"
@@ -5248,7 +5238,7 @@
                             },
                             "TagDatasetActionoutput_svg": {
                                 "action_arguments": {
-                                    "tags": "snail_plot_svg"
+                                    "tags": "snail_plot_svg,asm1"
                                 },
                                 "action_type": "TagDatasetAction",
                                 "output_name": "output_svg"
@@ -5281,7 +5271,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "1f2d4be9-0eee-49dc-811f-63bcb017c567",
+            "uuid": "0d5e8642-2b8a-44e6-8a75-23690b910e4a",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -5865,14 +5855,14 @@
                         "post_job_actions": {
                             "TagDatasetActionblobdir": {
                                 "action_arguments": {
-                                    "tags": "blobdir_tgz"
+                                    "tags": "blobdir_tgz,asm2"
                                 },
                                 "action_type": "TagDatasetAction",
                                 "output_name": "blobdir"
                             },
                             "TagDatasetActionoutput_svg": {
                                 "action_arguments": {
-                                    "tags": "blob_plot_svg"
+                                    "tags": "blob_plot_svg,asm2"
                                 },
                                 "action_type": "TagDatasetAction",
                                 "output_name": "output_svg"
@@ -5941,7 +5931,7 @@
                             },
                             "TagDatasetActionoutput_svg": {
                                 "action_arguments": {
-                                    "tags": "snail_plot_svg"
+                                    "tags": "snail_plot_svg,asm2"
                                 },
                                 "action_type": "TagDatasetAction",
                                 "output_name": "output_svg"
@@ -5974,7 +5964,7 @@
             },
             "tool_id": null,
             "type": "subworkflow",
-            "uuid": "745e655d-a784-44cd-a144-78fe013884fd",
+            "uuid": "6afeea6e-2860-4c77-bd24-2f0d85597b9e",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -6068,7 +6058,7 @@
             "tool_uuid": null,
             "tool_version": "1.3+galaxy4",
             "type": "tool",
-            "uuid": "7cb4e015-c341-4ed3-98eb-5ba368d2b484",
+            "uuid": "dd7f05d6-a3d2-4018-b738-1e0f5622e4c2",
             "when": null,
             "workflow_outputs": []
         },
@@ -6119,7 +6109,7 @@
             "tool_uuid": null,
             "tool_version": "1.3+galaxy6",
             "type": "tool",
-            "uuid": "77acb677-06c1-43aa-aafe-c7269c3c3016",
+            "uuid": "d2c79ac3-6354-430b-8213-21e50ab3ef42",
             "when": null,
             "workflow_outputs": []
         },
@@ -6197,7 +6187,7 @@
             "tool_uuid": null,
             "tool_version": "0.2.5+galaxy3",
             "type": "tool",
-            "uuid": "f8aac2db-8565-4dd8-9946-88fd00f252c2",
+            "uuid": "9ba4c222-c139-4b9f-9a53-da90d54d43a1",
             "when": "$(inputs.when)",
             "workflow_outputs": []
         },
@@ -6286,7 +6276,7 @@
             "tool_uuid": null,
             "tool_version": "2.1.0+galaxy0",
             "type": "tool",
-            "uuid": "b09a3c9a-cde8-44ce-a299-ed8daeefc45f",
+            "uuid": "bf372014-cec5-4e71-8373-8c9ceb224004",
             "when": null,
             "workflow_outputs": []
         }
@@ -6294,6 +6284,6 @@
     "tags": [
         "name:ERGA"
     ],
-    "uuid": "2c470451-8a14-4eea-8837-9b03dc9517e5",
-    "version": 4
+    "uuid": "c9e1b1b5-abe1-4cf4-a6ba-d126bae10f44",
+    "version": 2
 }
